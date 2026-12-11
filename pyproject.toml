@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tls-ocsp-staple-cutover-validator"
+version = "1.0.0"
+description = "Deterministic generation-fenced TLS OCSP stapling cutover validator"
+requires-python = ">=3.10"
+dependencies = []
+
+[tool.setuptools.packages.find]
+include = ["ocsp_cutover*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
